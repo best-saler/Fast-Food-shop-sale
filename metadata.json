@@ -1,0 +1,6 @@
+{
+  "name": "Northfield Studio",
+  "description": "Independent architecture and industrial design studio crafting timber homes, cultural pavilions, and durable everyday objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
