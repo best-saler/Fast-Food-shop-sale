@@ -36,7 +36,6 @@ jobs:
         run: |
           test -f dist/index.html
           test -d dist/assets/aistudio
-          touch dist/.nojekyll
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
